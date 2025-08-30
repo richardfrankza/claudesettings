@@ -1,0 +1,22 @@
+# Ignore everything by default
+*
+
+# Keep Claude settings
+!settings.json
+!settings.local.json
+
+# Keep agents
+!agents/
+!agents/*.md
+
+# Keep commands  
+!commands/
+!commands/*.md
+
+# Keep plugins config
+!plugins/
+!plugins/config.json
+
+# Keep git files
+!.gitignore
+!.git
